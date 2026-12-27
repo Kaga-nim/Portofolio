@@ -1459,7 +1459,7 @@ section,
 .portfolio .featured-project-card img {
   width: 100%;
   height: 100%;
-  min-height: 280px;
+  min-height: 0;
   object-fit: cover;
 }
 
@@ -1609,4 +1609,295 @@ section,
   color: color-mix(in srgb, var(--default-color), transparent 20%);
   font-family: var(--nav-font);
   line-height: 1.3;
+}
+
+/*--------------------------------------------------------------
+# Hero Tagline Animation
+--------------------------------------------------------------*/
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.hero-tagline {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: .5px;
+  margin-bottom: 12px;
+  color: #fff;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ht-word {
+  opacity: 0;
+  animation: fadeSlideUp .6s ease forwards;
+}
+
+.hero-chips {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.hero-chip {
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: rgba(255,255,255,.9);
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 4px;
+  padding: 4px 10px;
+}
+
+.hero-chip-sep {
+  color: rgba(255,255,255,.4);
+  font-size: .9rem;
+}
+
+/*--------------------------------------------------------------
+# Visitor Badge
+--------------------------------------------------------------*/
+.visitor-badge {
+  position: absolute;
+  top: 18px; right: 20px;
+  z-index: 10;
+  display: inline-flex; align-items: center; gap: 6px;
+  background: rgba(255,255,255,.13);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,.25);
+  color: #fff; text-decoration: none;
+  font-size: .78rem; font-weight: 600;
+  padding: 6px 14px; border-radius: 50px;
+  transition: background .2s, transform .2s;
+  letter-spacing: .02em;
+}
+.visitor-badge:hover { background: rgba(255,255,255,.22); transform: translateY(-1px); color: #fff; }
+.visitor-badge i { font-size: .9rem; opacity: .9; }
+.visitor-badge .vc-sep { opacity: .4; }
+.visitor-badge .vc-label { opacity: .75; font-weight: 400; }
+
+/*--------------------------------------------------------------
+# Semester 4 Subject Cards
+--------------------------------------------------------------*/
+.s4-card {
+  background: var(--surface-color);
+  border-radius: 16px;
+  border: 1.5px solid color-mix(in srgb, var(--default-color), transparent 88%);
+  padding: 24px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow .25s, transform .25s, border-color .25s;
+}
+.s4-card--active {
+  border-color: var(--accent-color);
+  cursor: pointer;
+}
+.s4-card--active:hover {
+  box-shadow: 0 10px 32px color-mix(in srgb, var(--accent-color), transparent 82%);
+  transform: translateY(-4px);
+}
+.s4-card--soon {
+  opacity: .72;
+  cursor: default;
+}
+.s4-card-icon {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+.s4-card--active .s4-card-icon { color: var(--accent-color); }
+.s4-card--soon  .s4-card-icon { color: #adb5bd; }
+.s4-card-title {
+  font-weight: 700;
+  font-size: .95rem;
+  color: var(--heading-color);
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+.s4-card-desc {
+  font-size: .8rem;
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+  line-height: 1.55;
+  flex: 1;
+  margin-bottom: 16px;
+}
+.s4-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.s4-badge {
+  font-size: .75rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 50px;
+  background: color-mix(in srgb, var(--accent-color), transparent 90%);
+  color: var(--accent-color);
+}
+.s4-card--soon .s4-badge {
+  background: #f0f0f0;
+  color: #adb5bd;
+}
+.s4-link {
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--accent-color);
+}
+.s4-soon-label {
+  font-size: .75rem;
+  font-weight: 600;
+  color: #adb5bd;
+}
+.s4-footnote {
+  font-size: 0.85rem;
+}
+
+/*--------------------------------------------------------------
+# Publications
+--------------------------------------------------------------*/
+.resume-title-spaced {
+  margin-top: 28px;
+}
+
+.pub-link-btn {
+  display: inline-block;
+  background: var(--accent-color);
+  color: #fff;
+  border-radius: 6px;
+  padding: 5px 14px;
+  font-size: .82rem;
+  font-weight: 600;
+}
+.pub-link-btn:hover { color: #fff; }
+
+.badge-review {
+  display: inline-block;
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffc107;
+  border-radius: 6px;
+  padding: 4px 12px;
+  font-size: .78rem;
+  font-weight: 600;
+}
+
+/*--------------------------------------------------------------
+# Portfolio — Project Badges & Links
+--------------------------------------------------------------*/
+.project-badge {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 20px;
+  margin-top: 6px;
+}
+.badge-live     { background: #d1fae5; color: #065f46; }
+.badge-research { background: #ede9fe; color: #5b21b6; }
+.badge-proto    { background: #fff3cd; color: #92400e; }
+.badge-wip      { background: #f3f4f6; color: #374151; }
+
+.portfolio-title-link {
+  color: inherit;
+  text-decoration: none;
+}
+.portfolio-title-link:hover { color: var(--accent-color); }
+
+/*--------------------------------------------------------------
+# GitHub Section
+--------------------------------------------------------------*/
+.github-section .gh-stat-img {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+}
+.github-section .gh-contrib {
+  width: 100%;
+  border-radius: 10px;
+  filter: invert(0);
+}
+@media (prefers-color-scheme: dark) {
+  .github-section .gh-contrib { filter: invert(1) hue-rotate(180deg); }
+}
+.github-section .gh-readme-img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+.github-section .gh-heading {
+  font-size: .85rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+}
+.github-section .gh-star-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--heading-color);
+  color: var(--contrast-color);
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: .9rem;
+  font-weight: 600;
+  transition: background .2s, transform .2s;
+  margin-top: 8px;
+}
+.github-section .gh-star-btn:hover {
+  background: color-mix(in srgb, var(--heading-color), transparent 20%);
+  color: var(--contrast-color);
+  transform: translateY(-2px);
+}
+.github-section .gh-star-btn i { font-size: 1rem; color: #ffd33d; }
+.github-section .gh-cta-icon { font-size: 3rem; margin-bottom: 8px; }
+.github-section .gh-cta-text {
+  font-size: .9rem;
+  line-height: 1.7;
+}
+.github-section .gh-handle {
+  font-size: .85rem;
+}
+.github-section .gh-mini-stat-num {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--accent-color);
+}
+.github-section .gh-mini-stat-label {
+  font-size: .75rem;
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+}
+
+/*--------------------------------------------------------------
+# Contact — Map & Form Messages
+--------------------------------------------------------------*/
+.map-iframe {
+  border: 0;
+  width: 100%;
+  max-width: 400px;
+  height: 270px;
+  display: block;
+}
+
+.form-msg {
+  margin-bottom: 8px;
+  font-size: .9rem;
+}
+.form-msg--loading { color: #6c757d; }
+.form-msg--error   { color: #dc3545; }
+.form-msg--success { color: #198754; }
+
+/*--------------------------------------------------------------
+# Footer Credits
+--------------------------------------------------------------*/
+.footer-credits {
+  font-size: 0.8rem;
+  opacity: 0.7;
 }
