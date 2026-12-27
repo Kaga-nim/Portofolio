@@ -12,7 +12,7 @@
 
 **Personal portfolio of Habib Abdul Ghani — Guru DKV · Python Programmer · AI Enthusiast**
 
-[🚀 Live Demo](https://habibabdulghani.vercel.app/) · [📊 Visitor Stats](https://habibabdulghani.vercel.app/visitor.html) · [👤 GitHub](https://github.com/Kaga-nim)
+[🚀 Live Demo](https://habibabdulghani.vercel.app/) · [📊 Visitor Stats](https://habibabdulghani.vercel.app/visitor.html) · [👤 GitHub](https://github.com/Kaga-nim) · [🎮 Bangkok MLBB](https://bangkok-mlbb.vercel.app/)
 
 </div>
 
@@ -171,6 +171,14 @@ This portfolio uses **GoatCounter** for privacy-friendly, open-source analytics.
 
 ---
 
+## 🎮 Bangkok MLBB
+
+Live fan tool untuk Mobile Legends: meta hero tier list, counter-pick draft, dan spinner tim.
+
+**Website:** [https://bangkok-mlbb.vercel.app](https://bangkok-mlbb.vercel.app/)
+
+---
+
 ## 👤 Author
 
 <div align="center">
@@ -182,6 +190,7 @@ This portfolio uses **GoatCounter** for privacy-friendly, open-source analytics.
 | | |
 |---|---|
 | 🐙 GitHub | [@Kaga-nim](https://github.com/Kaga-nim) |
+| 🎮 Bangkok MLBB | [bangkok-mlbb.vercel.app](https://bangkok-mlbb.vercel.app/) |
 | 💼 LinkedIn | [habibabdulghani01](https://www.linkedin.com/in/habibabdulghani01) |
 | 📧 Email | ab.ghanie123@gmail.com |
 
