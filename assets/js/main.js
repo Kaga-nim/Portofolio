@@ -225,7 +225,7 @@
    * Tech stack auto-scroll marquee
    * Scrolls right automatically; pauses on hover and for 2s after user interaction.
    */
-  const techGrid = document.querySelector('.tech-stack .tech-grid');
+  const techGrid = document.querySelector('.skills .tech-grid');
   if (techGrid && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const items = Array.from(techGrid.children);
     const set1 = document.createElement('div');

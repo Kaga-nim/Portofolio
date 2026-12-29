@@ -1440,26 +1440,34 @@ section,
 }
 
 /*--------------------------------------------------------------
-# Tech Stack Section
+# Skills — Tools marquee
 --------------------------------------------------------------*/
-.tech-stack .tech-grid {
+.skills .tech-subtitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-align: center;
+  margin: 45px 0 10px;
+  color: var(--heading-color);
+}
+
+.skills .tech-grid {
   display: flex;
   overflow-x: auto;
   scrollbar-width: none;
   cursor: grab;
   padding: 4px 2px 12px;
 }
-.tech-stack .tech-grid::-webkit-scrollbar { display: none; }
-.tech-stack .tech-grid:active { cursor: grabbing; }
+.skills .tech-grid::-webkit-scrollbar { display: none; }
+.skills .tech-grid:active { cursor: grabbing; }
 
-.tech-stack .tech-set {
+.skills .tech-set {
   display: flex;
   gap: 16px;
   padding-right: 16px;
   flex: none;
 }
 
-.tech-stack .tech-item {
+.skills .tech-item {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1473,19 +1481,19 @@ section,
   border: 1px solid transparent;
 }
 
-.tech-stack .tech-item:hover {
+.skills .tech-item:hover {
   transform: translateY(-5px);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
   border-color: color-mix(in srgb, var(--accent-color), transparent 70%);
 }
 
-.tech-stack .tech-item img {
+.skills .tech-item img {
   width: 42px;
   height: 42px;
   object-fit: contain;
 }
 
-.tech-stack .tech-item span {
+.skills .tech-item span {
   font-size: 11px;
   font-weight: 600;
   text-align: center;
