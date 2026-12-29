@@ -806,6 +806,30 @@ section,
   transition: 0.3s;
 }
 
+.portfolio .portfolio-placeholder {
+  width: 100%;
+  height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #0d1b2a 0%, #16324f 60%, #1b2a4a 100%);
+  color: #fff;
+}
+.portfolio .portfolio-placeholder i {
+  font-size: 2.6rem;
+  color: var(--accent-color);
+}
+.portfolio .portfolio-placeholder .pp-label {
+  font-family: var(--nav-font);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: .65;
+}
+
 .portfolio .portfolio-content .portfolio-info {
   opacity: 0;
   position: absolute;
