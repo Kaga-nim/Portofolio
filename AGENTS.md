@@ -24,3 +24,8 @@
 - Because of that lock, nav-link clicks CANNOT rely on native anchor jump. `main.js` intercepts `#navmenu a` clicks: closes menu first, then `window.scrollTo({top, behavior:'smooth'})` after ~350ms (sidebar transition is 0.3s). Do not remove this handler or switch back to `scrollIntoView` — it misbehaves on mobile browsers.
 - If the page ever feels frozen on mobile, check for a stuck `header-open` class on `<body>`; a resize listener clears it at ≥1200px.
 - JS is aggressively cached on phones — after pushing `main.js`/`main.css` changes, tell the user to hard-refresh or test in incognito before assuming a regression.
+
+## Backlog (discussed, not yet done)
+- Case studies: add a short "problem → solution → result" line per portfolio project card (user wants this eventually).
+- Testimonials section: skipped for now (needs real quotes first).
+- Target audience is recruiters/full-time jobs — do NOT add freelance "services" sections.
