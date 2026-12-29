@@ -224,6 +224,10 @@ h6 {
   left: 0;
 }
 
+body.header-open {
+  overflow: hidden;
+}
+
 .header .header-toggle {
   color: var(--contrast-color);
   background-color: var(--accent-color);
