@@ -806,30 +806,6 @@ section,
   transition: 0.3s;
 }
 
-.portfolio .portfolio-placeholder {
-  width: 100%;
-  height: 220px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  background: linear-gradient(135deg, #0d1b2a 0%, #16324f 60%, #1b2a4a 100%);
-  color: #fff;
-}
-.portfolio .portfolio-placeholder i {
-  font-size: 2.6rem;
-  color: var(--accent-color);
-}
-.portfolio .portfolio-placeholder .pp-label {
-  font-family: var(--nav-font);
-  font-size: .72rem;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  opacity: .65;
-}
-
 .portfolio .portfolio-content .portfolio-info {
   opacity: 0;
   position: absolute;
@@ -1446,110 +1422,6 @@ section,
 }
 
 /*--------------------------------------------------------------
-# Portfolio — Featured Project
---------------------------------------------------------------*/
-.portfolio .featured-project-card {
-  background: var(--surface-color);
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
-  margin-bottom: 50px;
-  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 80%);
-}
-
-.portfolio .featured-project-card img {
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  object-fit: cover;
-}
-
-.portfolio .featured-project-card .featured-content {
-  padding: 36px 30px;
-}
-
-.portfolio .featured-badge {
-  background: var(--accent-color);
-  color: #fff;
-  font-size: 11px;
-  font-weight: 700;
-  padding: 5px 14px;
-  border-radius: 20px;
-  display: inline-block;
-  margin-bottom: 14px;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-}
-
-.portfolio .featured-project-card h3 {
-  font-size: 26px;
-  font-weight: 700;
-  margin-bottom: 10px;
-  color: var(--heading-color);
-}
-
-.portfolio .featured-project-card .featured-desc {
-  font-size: 15px;
-  margin-bottom: 18px;
-  color: color-mix(in srgb, var(--default-color), transparent 20%);
-  line-height: 1.7;
-}
-
-.portfolio .featured-project-card .tech-tags {
-  margin-bottom: 24px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
-.portfolio .featured-project-card .tech-tags span {
-  background: color-mix(in srgb, var(--accent-color), transparent 88%);
-  color: var(--accent-color);
-  font-size: 12px;
-  font-weight: 600;
-  padding: 4px 12px;
-  border-radius: 4px;
-  font-family: var(--nav-font);
-}
-
-.portfolio .featured-project-card .project-links {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-
-.portfolio .featured-project-card .project-links a {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 9px 20px;
-  border-radius: 50px;
-  font-size: 14px;
-  font-weight: 600;
-  transition: 0.3s;
-  text-decoration: none;
-}
-
-.portfolio .featured-project-card .btn-github {
-  background: var(--heading-color);
-  color: var(--contrast-color);
-}
-
-.portfolio .featured-project-card .btn-github:hover {
-  background: color-mix(in srgb, var(--heading-color), transparent 20%);
-  color: var(--contrast-color);
-}
-
-.portfolio .other-projects-title {
-  font-size: 18px;
-  font-weight: 700;
-  color: var(--heading-color);
-  margin-bottom: 20px;
-  padding-bottom: 10px;
-  border-bottom: 2px solid color-mix(in srgb, var(--default-color), transparent 88%);
-}
-
-/*--------------------------------------------------------------
 # Portfolio — GitHub Link on Cards
 --------------------------------------------------------------*/
 .portfolio .portfolio-info .github-link {
@@ -1799,10 +1671,7 @@ section,
   border-radius: 20px;
   margin-top: 6px;
 }
-.badge-live     { background: #d1fae5; color: #065f46; }
-.badge-research { background: #ede9fe; color: #5b21b6; }
-.badge-proto    { background: #fff3cd; color: #92400e; }
-.badge-wip      { background: #f3f4f6; color: #374151; }
+.badge-live { background: #d1fae5; color: #065f46; }
 
 .portfolio-title-link {
   color: inherit;
