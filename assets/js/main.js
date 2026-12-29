@@ -26,9 +26,13 @@
    * Hide mobile nav on same-page/hash links
    */
   document.querySelectorAll('#navmenu a').forEach(navmenu => {
-    navmenu.addEventListener('click', () => {
-      if (document.querySelector('.header-show')) {
-        headerToggle();
+    navmenu.addEventListener('click', (e) => {
+      if (!document.querySelector('.header-show')) return;
+      e.preventDefault();
+      headerToggle();
+      const target = document.querySelector(navmenu.getAttribute('href'));
+      if (target) {
+        setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 350);
       }
     });
 
