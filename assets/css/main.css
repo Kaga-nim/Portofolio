@@ -1746,25 +1746,6 @@ section,
 }
 
 /*--------------------------------------------------------------
-# Contact — Map & Form Messages
---------------------------------------------------------------*/
-.map-iframe {
-  border: 0;
-  width: 100%;
-  max-width: 400px;
-  height: 270px;
-  display: block;
-}
-
-.form-msg {
-  margin-bottom: 8px;
-  font-size: .9rem;
-}
-.form-msg--loading { color: #6c757d; }
-.form-msg--error   { color: #dc3545; }
-.form-msg--success { color: #198754; }
-
-/*--------------------------------------------------------------
 # Resume — Certificate Thumbnails
 --------------------------------------------------------------*/
 .cert-thumbs {

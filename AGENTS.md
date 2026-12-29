@@ -14,5 +14,6 @@
 ## Conventions
 - Custom component styles go in `assets/css/main.css` (appended sections at bottom), not inline `<style>` in HTML.
 - Images for certificates/docs live in `assets/img/` with kebab-case names (e.g. `brin-sertifikat-magang.jpg`).
-- Contact form posts to Formspree; visitor counter uses GoatCounter (`GC_CODE = 'habibabdulghani'` in `index.html`).
+- Contact section is info-only (no form/map) — reach out via WhatsApp/email/LinkedIn links.
+- Visitor counter uses GoatCounter (`GC_CODE = 'habibabdulghani'` in `index.html`); stats API at `api/stats.js` (Vercel serverless, needs `GC_TOKEN` env var).
 - Preview locally with `python -m http.server 8000` from repo root.
