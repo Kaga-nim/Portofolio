@@ -1681,6 +1681,13 @@ section,
 .visitor-badge .vc-sep { opacity: .4; }
 .visitor-badge .vc-label { opacity: .75; font-weight: 400; }
 
+@media (max-width: 1199px) {
+  .visitor-badge {
+    top: 70px;
+    right: 15px;
+  }
+}
+
 /*--------------------------------------------------------------
 # Semester 4 Subject Cards
 --------------------------------------------------------------*/
