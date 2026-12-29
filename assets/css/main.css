@@ -1444,9 +1444,19 @@ section,
 --------------------------------------------------------------*/
 .tech-stack .tech-grid {
   display: flex;
-  flex-wrap: wrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  cursor: grab;
+  padding: 4px 2px 12px;
+}
+.tech-stack .tech-grid::-webkit-scrollbar { display: none; }
+.tech-stack .tech-grid:active { cursor: grabbing; }
+
+.tech-stack .tech-set {
+  display: flex;
   gap: 16px;
-  justify-content: center;
+  padding-right: 16px;
+  flex: none;
 }
 
 .tech-stack .tech-item {

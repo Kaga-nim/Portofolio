@@ -210,4 +210,43 @@
   window.addEventListener('load', navmenuScrollspy);
   document.addEventListener('scroll', navmenuScrollspy);
 
+  /**
+   * Tech stack auto-scroll marquee
+   * Scrolls right automatically; pauses on hover and for 2s after user interaction.
+   */
+  const techGrid = document.querySelector('.tech-stack .tech-grid');
+  if (techGrid && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const items = Array.from(techGrid.children);
+    const set1 = document.createElement('div');
+    set1.className = 'tech-set';
+    items.forEach(item => set1.appendChild(item));
+    techGrid.appendChild(set1);
+    techGrid.appendChild(set1.cloneNode(true));
+
+    const setWidth = set1.offsetWidth;
+    const SPEED = 0.5; // px per frame
+    let paused = false;
+    let hovered = false;
+    let idleTimer = null;
+
+    function resumeLater() {
+      paused = true;
+      clearTimeout(idleTimer);
+      idleTimer = setTimeout(() => { paused = false; }, 2000);
+    }
+    ['pointerdown', 'wheel', 'touchstart', 'touchmove'].forEach(evt =>
+      techGrid.addEventListener(evt, resumeLater, { passive: true })
+    );
+    techGrid.addEventListener('mouseenter', () => { hovered = true; });
+    techGrid.addEventListener('mouseleave', () => { hovered = false; });
+
+    (function marquee() {
+      if (!paused && !hovered) {
+        techGrid.scrollLeft += SPEED;
+        if (techGrid.scrollLeft >= setWidth) techGrid.scrollLeft -= setWidth;
+      }
+      requestAnimationFrame(marquee);
+    })();
+  }
+
 })();
