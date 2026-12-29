@@ -1789,7 +1789,7 @@ section,
   transform: translateY(-2px);
 }
 .github-section .gh-star-btn i { font-size: 1rem; color: #ffd33d; }
-.github-section .gh-cta-icon { font-size: 3rem; margin-bottom: 8px; }
+.github-section .gh-cta-icon { font-size: 3rem; margin-bottom: 8px; color: var(--accent-color); }
 .github-section .gh-cta-text {
   font-size: .9rem;
   line-height: 1.7;
