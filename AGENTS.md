@@ -17,3 +17,10 @@
 - Contact section is info-only (no form/map) — reach out via WhatsApp/email/LinkedIn links.
 - Visitor counter uses GoatCounter (`GC_CODE = 'habibabdulghani'` in `index.html`); stats API at `api/stats.js` (Vercel serverless, needs `GC_TOKEN` env var).
 - Preview locally with `python -m http.server 8000` from repo root.
+
+## Mobile navigation (gotchas)
+- Sidebar is off-canvas below 1200px (`left:-100%`), toggled by `.header-toggle` (bottom-right FAB) which adds `.header-show` to `#header` and `.header-open` to `<body>`.
+- `.header-open { overflow:hidden }` locks background scroll while menu is open — this is intentional.
+- Because of that lock, nav-link clicks CANNOT rely on native anchor jump. `main.js` intercepts `#navmenu a` clicks: closes menu first, then `window.scrollTo({top, behavior:'smooth'})` after ~350ms (sidebar transition is 0.3s). Do not remove this handler or switch back to `scrollIntoView` — it misbehaves on mobile browsers.
+- If the page ever feels frozen on mobile, check for a stuck `header-open` class on `<body>`; a resize listener clears it at ≥1200px.
+- JS is aggressively cached on phones — after pushing `main.js`/`main.css` changes, tell the user to hard-refresh or test in incognito before assuming a regression.

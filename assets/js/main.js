@@ -22,17 +22,28 @@
   }
   headerToggleBtn.addEventListener('click', headerToggle);
 
+  // Safety: never leave body scroll-locked if viewport grows to desktop size
+  window.addEventListener('resize', () => {
+    if (window.innerWidth >= 1200) {
+      document.body.classList.remove('header-open');
+    }
+  });
+
   /**
    * Hide mobile nav on same-page/hash links
    */
   document.querySelectorAll('#navmenu a').forEach(navmenu => {
     navmenu.addEventListener('click', (e) => {
-      if (!document.querySelector('.header-show')) return;
+      const href = navmenu.getAttribute('href');
+      if (!document.querySelector('.header-show') || !href || !href.startsWith('#')) return;
       e.preventDefault();
       headerToggle();
-      const target = document.querySelector(navmenu.getAttribute('href'));
+      const target = document.querySelector(href);
       if (target) {
-        setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 350);
+        setTimeout(() => {
+          const top = target.getBoundingClientRect().top + window.scrollY;
+          window.scrollTo({ top: top, behavior: 'smooth' });
+        }, 350);
       }
     });
 
