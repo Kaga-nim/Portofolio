@@ -158,10 +158,10 @@ h6 {
 }
 
 .header .profile-img img {
-  margin: 10px auto;
+  margin: 8px auto;
   display: block;
-  width: 96px;
-  border: 6px solid color-mix(in srgb, var(--default-color), transparent 85%);
+  width: 88px;
+  border: 5px solid color-mix(in srgb, var(--default-color), transparent 85%);
 }
 
 .header .logo {
@@ -175,14 +175,14 @@ h6 {
 }
 
 .header .logo h1 {
-  font-size: 20px;
+  font-size: 19px;
   margin: 0;
   font-weight: 700;
   color: var(--heading-color);
 }
 
 .header .social-links {
-  margin: 0 0 12px 0;
+  margin: 0 0 10px 0;
 }
 
 .header .social-links a {
@@ -195,8 +195,8 @@ h6 {
   margin: 0 2px;
   border-radius: 50%;
   text-align: center;
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
   transition: 0.3s;
 }
 
@@ -273,7 +273,7 @@ body.header-open {
 .navmenu a,
 .navmenu a:focus {
   color: var(--nav-color);
-  padding: 11px 10px;
+  padding: 9px 10px;
   font-family: var(--nav-font);
   font-size: 15px;
   font-weight: 400;
@@ -286,8 +286,8 @@ body.header-open {
 
 .navmenu a .navicon,
 .navmenu a:focus .navicon {
-  font-size: 18px;
-  margin-right: 8px;
+  font-size: 17px;
+  margin-right: 7px;
 }
 
 .navmenu a .toggle-dropdown,
