@@ -1895,6 +1895,45 @@ section,
 .form-msg--success { color: #198754; }
 
 /*--------------------------------------------------------------
+# Resume — Certificate Thumbnails
+--------------------------------------------------------------*/
+.cert-thumbs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.cert-thumb {
+  flex: 1 1 140px;
+  max-width: 220px;
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+  transition: transform .25s, box-shadow .25s;
+}
+.cert-thumb:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.cert-thumb img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+.cert-thumb-label {
+  display: block;
+  font-size: .72rem;
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  padding: 6px 8px;
+  background: var(--surface-color);
+}
+
+/*--------------------------------------------------------------
 # Footer Credits
 --------------------------------------------------------------*/
 .footer-credits {
