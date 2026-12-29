@@ -157,6 +157,11 @@ h6 {
   border-right: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
 }
 
+.header .profile-img a {
+  display: block;
+  line-height: 0;
+}
+
 .header .profile-img img {
   margin: 8px auto;
   display: block;
