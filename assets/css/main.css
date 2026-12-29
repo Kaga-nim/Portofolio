@@ -236,7 +236,8 @@ h6 {
   cursor: pointer;
   position: fixed;
   top: 15px;
-  right: 15px;
+  left: 15px;
+  right: auto;
   z-index: 9999;
   transition: background-color 0.3s;
 }
@@ -1680,13 +1681,6 @@ section,
 .visitor-badge i { font-size: .9rem; opacity: .9; }
 .visitor-badge .vc-sep { opacity: .4; }
 .visitor-badge .vc-label { opacity: .75; font-weight: 400; }
-
-@media (max-width: 1199px) {
-  .visitor-badge {
-    top: 70px;
-    right: 15px;
-  }
-}
 
 /*--------------------------------------------------------------
 # Semester 4 Subject Cards
