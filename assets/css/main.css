@@ -1632,8 +1632,10 @@ section,
 /*--------------------------------------------------------------
 # Publications
 --------------------------------------------------------------*/
-.resume-title-spaced {
-  margin-top: 28px;
+.pub-links {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
 .pub-link-btn {
@@ -1647,15 +1649,14 @@ section,
 }
 .pub-link-btn:hover { color: #fff; }
 
-.badge-review {
-  display: inline-block;
-  background: #fff3cd;
-  color: #856404;
-  border: 1px solid #ffc107;
-  border-radius: 6px;
-  padding: 4px 12px;
-  font-size: .78rem;
-  font-weight: 600;
+.pub-link-btn--ghost {
+  background: transparent;
+  color: var(--accent-color);
+  border: 1px solid var(--accent-color);
+}
+.pub-link-btn--ghost:hover {
+  background: color-mix(in srgb, var(--accent-color), transparent 90%);
+  color: var(--accent-color);
 }
 
 /*--------------------------------------------------------------
