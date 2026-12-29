@@ -1757,10 +1757,6 @@ section,
 @media (prefers-color-scheme: dark) {
   .github-section .gh-contrib { filter: invert(1) hue-rotate(180deg); }
 }
-.github-section .gh-readme-img {
-  max-width: 100%;
-  border-radius: 8px;
-}
 .github-section .gh-heading {
   font-size: .85rem;
   font-weight: 700;
