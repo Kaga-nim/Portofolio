@@ -2,8 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Update loc URL to your deployed domain after deployment -->
   <url>
-    <loc>https://kaga-nim.github.io/portofolio/</loc>
-    <lastmod>2025-07-17</lastmod>
+    <loc>https://habibabdulghani.vercel.app/</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
