@@ -1578,12 +1578,15 @@ section,
   opacity: .72;
   cursor: default;
 }
-.s4-card-icon {
+.s4-sem-num {
   font-size: 2rem;
-  margin-bottom: 12px;
+  font-weight: 800;
+  font-family: var(--heading-font);
+  line-height: 1;
+  margin-bottom: 10px;
+  color: var(--accent-color);
 }
-.s4-card--active .s4-card-icon { color: var(--accent-color); }
-.s4-card--soon  .s4-card-icon { color: #adb5bd; }
+.s4-card--soon .s4-sem-num { color: #c3c9d2; }
 .s4-card-title {
   font-weight: 700;
   font-size: .95rem;
