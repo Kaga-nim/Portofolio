@@ -6,34 +6,43 @@ module.exports = async function handler(req, res) {
   if (!token) return res.status(500).json({ error: 'Token not configured' });
 
   const headers = { 'Authorization': `Bearer ${token}` };
+  const BASE = 'https://habibabdulghani.goatcounter.com/api/v0/stats/hits';
+  const HOMEPAGE_PATHS = ['/', '/index.html'];
+
+  const now = new Date();
+  const pad = n => String(n).padStart(2, '0');
+  const fmt = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  const today = fmt(now);
+
+  const last7 = new Set();
+  for (let i = 0; i < 7; i++) {
+    last7.add(fmt(new Date(now - i * 24 * 60 * 60 * 1000)));
+  }
+  const weekStart = [...last7].sort()[0];
+
+  const getHits = (start, end) =>
+    fetch(`${BASE}?start=${start}&end=${end}`, { headers })
+      .then(r => r.json())
+      .then(d => {
+        if (d.hits === undefined) throw new Error('GoatCounter API error');
+        return d.hits.filter(h => HOMEPAGE_PATHS.includes(h.path));
+      });
 
   try {
-    const r = await fetch('https://habibabdulghani.goatcounter.com/api/v0/stats/hits', { headers });
-    const data = await r.json();
-    if (!r.ok) return res.status(r.status).json({ error: data });
+    const [allHits, weekHits] = await Promise.all([
+      getHits('2020-01-01', today),   // range lebar → hit.count = total all-time
+      getHits(weekStart, today)      // range pendek → daily per hari
+    ]);
 
-    const now = new Date();
-    const pad = n => String(n).padStart(2, '0');
-    const fmt = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
-
-    const today = fmt(now);
-    const last7 = new Set();
-    for (let i = 0; i < 7; i++) {
-      last7.add(fmt(new Date(now - i * 24 * 60 * 60 * 1000)));
-    }
+    const totalCount = allHits.reduce((sum, h) => sum + (h.count || 0), 0);
 
     let todayCount = 0;
     let weekCount = 0;
-    let totalCount = 0;
-
-    for (const hit of data.hits || []) {
-      if (hit.path !== '/') continue; // hanya hitung root path
-      totalCount = hit.count || 0;
+    for (const hit of weekHits) {
       for (const stat of hit.stats || []) {
-        const day = stat.day;
         const daily = stat.daily || 0;
-        if (day === today) todayCount += daily;
-        if (last7.has(day)) weekCount += daily;
+        if (stat.day === today) todayCount += daily;
+        if (last7.has(stat.day)) weekCount += daily;
       }
     }
 
