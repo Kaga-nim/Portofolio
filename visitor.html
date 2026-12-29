@@ -62,52 +62,6 @@
     .stat-card .stat-value { font-size: 2rem; font-weight: 800; color: var(--accent); line-height: 1; }
     .stat-card .stat-label { font-size: .8rem; color: var(--muted); margin-top: 4px; font-weight: 500; }
 
-    /* CHART AREA */
-    .chart-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px;
-      margin-bottom: 24px;
-      box-shadow: 0 4px 20px rgba(13,110,253,.04);
-    }
-    .chart-card h5 { font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: var(--muted); margin-bottom: 20px; }
-
-    /* Simple bar chart */
-    .bar-chart { display: flex; align-items: flex-end; gap: 4px; height: 120px; }
-    .bar-wrap { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; }
-    .bar {
-      width: 100%; border-radius: 4px 4px 0 0;
-      background: linear-gradient(180deg, #0d6efd, #6610f2);
-      min-height: 4px;
-      transition: opacity .2s;
-      cursor: pointer;
-      position: relative;
-    }
-    .bar:hover { opacity: .8; }
-    .bar-label { font-size: 9px; color: var(--muted); text-align: center; }
-
-    /* GoatCounter embed */
-    .gc-iframe-wrap { border-radius: 12px; overflow: hidden; border: 1px solid var(--border); }
-    .gc-iframe-wrap iframe { display: block; width: 100%; border: none; }
-
-    /* Setup guide */
-    .setup-card {
-      background: linear-gradient(135deg, #e8f0fe, #f0e8fe);
-      border: 1px dashed #0d6efd;
-      border-radius: 16px;
-      padding: 28px;
-      margin-bottom: 24px;
-    }
-    .setup-card h5 { font-size: 1rem; font-weight: 700; color: var(--accent); margin-bottom: 12px; }
-    .setup-step { display: flex; gap: 12px; margin-bottom: 10px; align-items: flex-start; }
-    .step-num { min-width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: #fff; font-size: .75rem; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
-    .step-text { font-size: .85rem; color: var(--text); line-height: 1.5; }
-    .step-text code { background: rgba(13,110,253,.1); padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: .8rem; color: var(--accent2); }
-
-    /* Contribution graph */
-    .contrib-img { width: 100%; border-radius: 10px; border: 1px solid var(--border); }
-
     /* Footer */
     .page-footer { text-align: center; padding: 32px 0; font-size: .8rem; color: var(--muted); border-top: 1px solid var(--border); margin-top: 40px; }
     .page-footer a { color: var(--accent); text-decoration: none; }
@@ -159,20 +113,6 @@
   </div>
 
 
-
-  <!-- GITHUB CONTRIBUTION -->
-  <div class="chart-card">
-    <h5><i class="bi bi-github me-2"></i>Aktivitas GitHub — @Kaga-nim</h5>
-    <a href="https://github.com/Kaga-nim" target="_blank">
-      <img class="contrib-img" src="https://ghchart.rshah.org/0d6efd/Kaga-nim" alt="GitHub Contributions" loading="lazy">
-    </a>
-    <div style="margin-top:16px;">
-      <a href="https://github.com/Kaga-nim" target="_blank"
-         style="display:inline-flex; align-items:center; gap:7px; background:#24292f; color:#fff; text-decoration:none; padding:8px 18px; border-radius:7px; font-size:.82rem; font-weight:600;">
-        <i class="bi bi-github"></i> Kunjungi Profil GitHub
-      </a>
-    </div>
-  </div>
 
 </div><!-- /container -->
 
