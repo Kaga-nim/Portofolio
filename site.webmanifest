@@ -1,0 +1,21 @@
+{
+  "name": "Habib Abdul Ghani — Portfolio",
+  "short_name": "HAG",
+  "description": "Programmer Python, AI Practitioner, dan Educator.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#040b14",
+  "theme_color": "#040b14",
+  "icons": [
+    {
+      "src": "assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

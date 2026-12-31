@@ -13,6 +13,7 @@
 
 ## Conventions
 - Custom component styles go in `assets/css/main.css` (appended sections at bottom), not inline `<style>` in HTML.
+- Favicon set: `favicon.ico` (root, 16/32/48), `assets/img/favicon.png` (64×64 source), `apple-touch-icon.png` (180×180), `icon-192/512.png` + `site.webmanifest` (root). All generated from `favicon.png` — update all of them together if the brand mark changes.
 - Images for certificates/docs live in `assets/img/` with kebab-case names (e.g. `brin-sertifikat-magang.jpg`).
 - Contact section is info-only (no form/map) — reach out via WhatsApp/email/LinkedIn links.
 - Visitor counter uses GoatCounter (`GC_CODE = 'habibabdulghani'` in `index.html`); stats API at `api/stats.js` (Vercel serverless, needs `GC_TOKEN` env var).
